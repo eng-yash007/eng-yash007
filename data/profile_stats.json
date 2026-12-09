@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09 03:30 UTC",
+  "last_updated": "2026-12-09 20:18 UTC",
   "github": {
     "status": "success",
     "username": "eng-yash007",
@@ -2521,18 +2521,18 @@
     "easy_solved": 110,
     "medium_solved": 87,
     "hard_solved": 10,
-    "ranking": 855087,
+    "ranking": 855587,
     "contest_rating": 1348.310946398709,
     "is_cached": false
   },
   "codechef": {
     "status": "success",
     "username": "yashgupta9171",
-    "problems_solved": 600,
-    "rating": 1294,
+    "problems_solved": 605,
+    "rating": 1330,
     "stars": "1\u2605",
     "highest_rating": 0,
-    "global_rank": 62899,
+    "global_rank": 56478,
     "country_rank": "Unavailable",
     "is_cached": false
   }
