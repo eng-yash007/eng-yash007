@@ -39,19 +39,21 @@ def generate_metrics_svg():
     lc_easy = lc.get("easy_solved", "Unavailable")
     lc_med = lc.get("medium_solved", "Unavailable")
     lc_hard = lc.get("hard_solved", "Unavailable")
-    lc_rank = lc.get("ranking", "Unavailable")
-    if isinstance(lc_rank, int):
-        lc_rank_fmt = f"#{lc_rank:,}"
+    lc_rating = lc.get("contest_rating")
+    if isinstance(lc_rating, (int, float)) and lc_rating > 0:
+        lc_rating_fmt = f"{int(round(lc_rating))}"
     else:
-        lc_rank_fmt = str(lc_rank)
+        lc_rating_fmt = "Unavailable"
+    lc_rating_size = "22" if lc_rating_fmt != "Unavailable" else "11"
 
-    cc_solved = cc.get("problems_solved", 592)
-    cc_stars = cc.get("stars", "1★")
-    cc_rank = cc.get("global_rank", "Unavailable")
-    if isinstance(cc_rank, int):
-        cc_rank_fmt = f"#{cc_rank:,}"
+    cc_solved = cc.get("problems_solved", "Unavailable")
+    cc_stars = cc.get("stars", "Unavailable")
+    cc_rating = cc.get("rating", "Unavailable")
+    if isinstance(cc_rating, (int, float)) and cc_rating > 0:
+        cc_rating_fmt = f"{int(round(cc_rating))}"
     else:
-        cc_rank_fmt = str(cc_rank)
+        cc_rating_fmt = "Unavailable"
+    cc_rating_size = "22" if cc_rating_fmt != "Unavailable" else "11"
 
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">
     <defs>
@@ -148,10 +150,10 @@ def generate_metrics_svg():
                 <text x="0" y="36" class="font-mono" font-size="9.5" fill="#F43F5E">Hard: {lc_hard}</text>
             </g>
 
-            <!-- Ranking -->
+            <!-- Contest Rating -->
             <g transform="translate(156, 0)">
-                <text x="0" y="0" class="font-mono text-muted" font-size="10">GLOBAL RANK</text>
-                <text x="0" y="20" class="font-mono text-white" font-size="11.5" font-weight="700">{lc_rank_fmt}</text>
+                <text x="0" y="0" class="font-mono text-muted" font-size="10">RATING</text>
+                <text x="0" y="24" class="font-sans text-white" font-size="{lc_rating_size}" font-weight="800">{lc_rating_fmt}</text>
             </g>
         </g>
         
@@ -174,16 +176,16 @@ def generate_metrics_svg():
             <text x="0" y="0" class="font-mono text-muted" font-size="10">PROBLEMS</text>
             <text x="0" y="24" class="font-sans text-white" font-size="22" font-weight="800">{cc_solved}</text>
             
-            <!-- Global Rank -->
-            <g transform="translate(86, 0)">
-                <text x="0" y="0" class="font-mono text-muted" font-size="10">GLOBAL RANK</text>
-                <text x="0" y="22" class="font-mono text-white" font-size="13" font-weight="700">{cc_rank_fmt}</text>
+            <!-- Rating -->
+            <g transform="translate(92, 0)">
+                <text x="0" y="0" class="font-mono text-muted" font-size="10">RATING</text>
+                <text x="0" y="24" class="font-sans text-white" font-size="{cc_rating_size}" font-weight="800">{cc_rating_fmt}</text>
             </g>
 
             <!-- Division -->
-            <g transform="translate(186, 0)">
+            <g transform="translate(180, 0)">
                 <text x="0" y="0" class="font-mono text-muted" font-size="10">DIVISION</text>
-                <text x="0" y="22" class="font-sans" font-size="16" font-weight="800" fill="#EA580C">{cc_stars}</text>
+                <text x="0" y="24" class="font-sans" font-size="20" font-weight="800" fill="#EA580C">{cc_stars}</text>
             </g>
         </g>
         
