@@ -40,7 +40,7 @@
 
 <br>
 
-<img src="./assets/metrics.svg" width="900" alt="System Metrics: GitHub, LeetCode, CodeChef">
+<img src="./assets/metrics.svg?v=2" width="900" alt="System Metrics: GitHub, LeetCode, CodeChef">
 
 <br>
 
@@ -50,7 +50,7 @@
     <td align="center" valign="middle"><a href="https://github.com/eng-yash007" target="_blank"><img src="./assets/badge_github.svg" width="132" height="34" alt="GitHub"></a></td>
     <td align="center" valign="middle"><a href="https://www.linkedin.com/in/eng-yash007/" target="_blank"><img src="./assets/badge_linkedin.svg" width="132" height="34" alt="LinkedIn"></a></td>
     <td align="center" valign="middle"><a href="https://leetcode.com/eng-yash007/" target="_blank"><img src="./assets/badge_leetcode.svg" width="132" height="34" alt="LeetCode"></a></td>
-    <td align="center" valign="middle"><a href="https://www.codechef.com/users/yashgupta9171" target="_blank"><img src="./assets/badge_codechef.svg" width="132" height="34" alt="CodeChef"></a></td>
+    <td align="center" valign="middle"><a href="https://www.codechef.com/users/yashgupta9171" target="_blank"><img src="./assets/badge_codechef.svg?v=2" width="132" height="34" alt="CodeChef"></a></td>
     <td align="center" valign="middle"><a href="mailto:yashgupta9171@gmail.com"><img src="./assets/badge_email.svg" width="132" height="34" alt="Email"></a></td>
   </tr>
 </table>
