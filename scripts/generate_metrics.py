@@ -194,6 +194,7 @@ def generate_metrics_svg():
 </svg>"""
 
     save_svg("metrics.svg", svg)
+    save_svg("metrics_v2.svg", svg)
     save_svg("stats.svg", svg)
 
 if __name__ == "__main__":

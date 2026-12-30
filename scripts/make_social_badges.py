@@ -80,6 +80,7 @@ def generate_all_badges():
     create_badge("LinkedIn", "eng-yash007", linkedin_icon, "#0a66c2", "#38bdf8", "assets/badge_linkedin.svg")
     create_badge("LeetCode", "eng-yash007", leetcode_icon, "#ffa116", "#fbbf24", "assets/badge_leetcode.svg")
     create_badge("CodeChef", "yashgupta9171", codechef_icon, "#ea580c", "#f97316", "assets/badge_codechef.svg")
+    create_badge("CodeChef", "yashgupta9171", codechef_icon, "#ea580c", "#f97316", "assets/badge_codechef_v2.svg")
     create_badge("Email", "Direct Connect", email_icon, "#ec4899", "#f472b6", "assets/badge_email.svg")
 
 if __name__ == "__main__":
