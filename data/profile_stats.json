@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01 05:59 UTC",
+  "last_updated": "2027-01-01 14:51 UTC",
   "github": {
     "status": "success",
     "username": "eng-yash007",
@@ -2533,7 +2533,7 @@
     "easy_solved": 121,
     "medium_solved": 91,
     "hard_solved": 10,
-    "ranking": 798718,
+    "ranking": 794701,
     "contest_rating": 1355.1561621651351,
     "is_cached": false
   },
@@ -2544,7 +2544,7 @@
     "rating": 1334,
     "stars": "1\u2605",
     "highest_rating": 0,
-    "global_rank": 53568,
+    "global_rank": 55706,
     "country_rank": "Unavailable",
     "is_cached": false
   }
